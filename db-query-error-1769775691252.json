@@ -1,0 +1,8 @@
+{
+  "query": "INSERT INTO salesReps (username, passwordHash, employeeId, fullName, phone, role, isActive) \nVALUES ('abdo002', '$2a$10$YourHashedPassword', 'EMP001', 'عبدالرحمن محمد علي', '0555985269', 'sales_rep', 'yes');",
+  "command": "mysql --batch --raw --column-names --default-character-set=utf8mb4 --host gateway03.us-east-1.prod.aws.tidbcloud.com --port 4000 --user 4MoK4EgRcSRV5WB.root --database QRyENxKjMh2YsfanAacfXX --execute INSERT INTO salesReps (username, passwordHash, employeeId, fullName, phone, role, isActive) \nVALUES ('abdo002', '$2a$10$YourHashedPassword', 'EMP001', 'عبدالرحمن محمد علي', '0555985269', 'sales_rep', 'yes');",
+  "returncode": 1,
+  "logs": [
+    "ERROR 1054 (42S22) at line 1: Unknown column 'phone' in 'field list'"
+  ]
+}

@@ -1,0 +1,1 @@
+ALTER TABLE `transactions` ADD `customerId` varchar(20);

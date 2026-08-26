@@ -1,0 +1,41 @@
+{
+  "version": "7",
+  "dialect": "mysql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "5",
+      "when": 1769720040067,
+      "tag": "0000_normal_bloodaxe",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "5",
+      "when": 1769720481399,
+      "tag": "0001_new_sleeper",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "5",
+      "when": 1769726703888,
+      "tag": "0002_lame_lifeguard",
+      "breakpoints": true
+    },
+    {
+      "idx": 3,
+      "version": "5",
+      "when": 1769729563160,
+      "tag": "0003_tired_skin",
+      "breakpoints": true
+    },
+    {
+      "idx": 4,
+      "version": "5",
+      "when": 1769773898901,
+      "tag": "0004_soft_black_widow",
+      "breakpoints": true
+    }
+  ]
+}

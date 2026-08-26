@@ -1,0 +1,9 @@
+{
+  "query": "DELETE FROM salesReps WHERE username = 'test_rep';",
+  "command": "mysql --batch --raw --column-names --default-character-set=utf8mb4 --host gateway03.us-east-1.prod.aws.tidbcloud.com --port 4000 --user 4MoK4EgRcSRV5WB.root --database QRyENxKjMh2YsfanAacfXX --execute DELETE FROM salesReps WHERE username = 'test_rep';",
+  "rows": [],
+  "messages": [],
+  "stdout": "",
+  "stderr": "",
+  "execution_time_ms": 1514
+}

@@ -1,0 +1,19 @@
+{
+  "query": "SELECT id, username, employeeId, fullName, role, isActive, passwordHash FROM salesReps WHERE username = 'abdo002';",
+  "command": "mysql --batch --raw --column-names --default-character-set=utf8mb4 --host gateway03.us-east-1.prod.aws.tidbcloud.com --port 4000 --user 4MoK4EgRcSRV5WB.root --database QRyENxKjMh2YsfanAacfXX --execute SELECT id, username, employeeId, fullName, role, isActive, passwordHash FROM salesReps WHERE username = 'abdo002';",
+  "rows": [
+    {
+      "id": "60003",
+      "username": "abdo002",
+      "employeeId": "EMP001",
+      "fullName": "عبدالرحمن محمد علي",
+      "role": "sales_rep",
+      "isActive": "yes",
+      "passwordHash": "$2b$10$qnoXOHgqvxIQplRxGnldvufIAJZtZbvX2aMVb5RM4sy6fM8ijk9mG"
+    }
+  ],
+  "messages": [],
+  "stdout": "id\tusername\temployeeId\tfullName\trole\tisActive\tpasswordHash\n60003\tabdo002\tEMP001\tعبدالرحمن محمد علي\tsales_rep\tyes\t$2b$10$qnoXOHgqvxIQplRxGnldvufIAJZtZbvX2aMVb5RM4sy6fM8ijk9mG\n",
+  "stderr": "",
+  "execution_time_ms": 1511
+}
